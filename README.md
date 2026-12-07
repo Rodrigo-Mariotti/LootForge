@@ -1,4 +1,4 @@
-# Gerador de Loot RPG
+# Gerador de Loot TTRPG D&D 5.5e
 
 Aplicação frontend em React, Vite e Tailwind CSS com API HTTP em Node.js e
 PostgreSQL. Login, acervo, presets, loots divulgados e dashboard usam a API;
